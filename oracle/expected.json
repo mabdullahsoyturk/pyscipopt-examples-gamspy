@@ -1,0 +1,897 @@
+{
+ "models/docs_tutorials/constypes.py": {
+  "source": "docs/tutorials/constypes.rst",
+  "kind": "executed",
+  "expected": {
+   "x": 0,
+   "y": 0,
+   "z": 1
+  }
+ },
+ "models/docs_tutorials/expressions.py": {
+  "source": "docs/tutorials/expressions.rst",
+  "kind": "executed",
+  "note": "blocks without objective: feasibility only",
+  "expected": {
+   "objective": 5.0,
+   "feasible": {
+    "poly": true,
+    "sqrt": true,
+    "abs": true,
+    "exp": true,
+    "sin": false
+   }
+  }
+ },
+ "models/docs_tutorials/iis.py": {
+  "source": "docs/tutorials/iis.rst",
+  "kind": "executed",
+  "note": "The IIS is not unique. The size is compared, and that the {c2, c4} of the custom finder is one.",
+  "expected": {
+   "status": "infeasible",
+   "iis_size": 2,
+   "custom_iis": [
+    "c2",
+    "c4"
+   ]
+  }
+ },
+ "models/docs_tutorials/lazycons.py": {
+  "source": "docs/tutorials/lazycons.rst",
+  "kind": "executed",
+  "note": "100 nodes instead of 300. The degree constraints as printed skip node 0 (range(i-1, 0, -1)), so the result (118.7151 for this instance) is not a tour and depends on the order of the cuts. The reference is the printed code with range(i-1, -1, -1).",
+  "expected": {
+   "objective": 117.657889093199
+  }
+ },
+ "models/docs_tutorials/matrix.py": {
+  "source": "docs/tutorials/matrix.rst",
+  "kind": "executed",
+  "note": "no objective: feasibility only",
+  "expected": {
+   "feasible": true
+  }
+ },
+ "models/docs_tutorials/model.py": {
+  "source": "docs/tutorials/model.rst",
+  "kind": "executed",
+  "expected": {
+   "objective": -20.0,
+   "x": 0.0,
+   "y": 0.0,
+   "z": 4.0
+  }
+ },
+ "models/finished/atsp.py": {
+  "source": "examples/finished/atsp.py",
+  "kind": "executed",
+  "expected": {
+   "mtz": 330.0,
+   "mtz_strong": 330.0,
+   "scf": 330.0,
+   "mcf": 330.0
+  }
+ },
+ "models/finished/bpp.py": {
+  "source": "examples/finished/bpp.py",
+  "kind": "executed",
+  "expected": {
+   "ffd_bins": 6,
+   "objective": 6.0
+  }
+ },
+ "models/finished/categorical_data.py": {
+  "source": "examples/finished/categorical_data.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 7.0
+  }
+ },
+ "models/finished/diet.py": {
+  "source": "examples/finished/diet.py",
+  "kind": "executed",
+  "expected": {
+   "dishes": {
+    "None": 9.0,
+    "3500": 8.0,
+    "3000": 6.0,
+    "2500": 3.0
+   }
+  }
+ },
+ "models/finished/eoq_en.py": {
+  "source": "examples/finished/eoq_en.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 1263.6617441394587
+  }
+ },
+ "models/finished/even.py": {
+  "source": "examples/finished/even.py",
+  "kind": "executed",
+  "expected": {
+   "parity": [
+    0,
+    1,
+    -1,
+    -1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "models/finished/flp.py": {
+  "source": "examples/finished/flp.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 5610.0,
+   "facilities": [
+    2,
+    3
+   ]
+  }
+ },
+ "models/finished/flp_benders.py": {
+  "source": "examples/finished/flp-benders.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 5610.0,
+   "facilities": [
+    2,
+    3
+   ]
+  }
+ },
+ "models/finished/gcp.py": {
+  "source": "examples/finished/gcp.py",
+  "kind": "executed",
+  "expected": {
+   "gcp": 6.0,
+   "gcp_low": 6.0,
+   "gcp_sos": 6.0
+  }
+ },
+ "models/finished/gcp_fixed_k.py": {
+  "source": "examples/finished/gcp_fixed_k.py",
+  "kind": "executed",
+  "expected": {
+   "colors": 7
+  }
+ },
+ "models/finished/kmedian.py": {
+  "source": "examples/finished/kmedian.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 14.452272128666316
+  }
+ },
+ "models/finished/lo_wines.py": {
+  "source": "examples/finished/lo_wines.py",
+  "kind": "executed",
+  "note": "SCIP reports the duals of the equivalent minimisation, so their sign is changed here. It treats the single-variable constraint on Castelao as a bound and shows its dual as the reduced cost of Sweet.",
+  "expected": {
+   "objective": 1230.0,
+   "x": {
+    "Dry": 10.0,
+    "Medium": 10.0,
+    "Sweet": 30.0
+   },
+   "dual": {
+    "Alfrocheiro": 4.0,
+    "Baga": 7.0,
+    "Castelao": 19.0
+   }
+  }
+ },
+ "models/finished/logical.py": {
+  "source": "examples/finished/logical.py",
+  "kind": "executed",
+  "note": "only the resultants are unique",
+  "expected": {
+   "and": 0,
+   "or": 1,
+   "xor_parity": 1,
+   "xor_resultant": 1
+  }
+ },
+ "models/finished/lotsizing_lazy.py": {
+  "source": "examples/finished/lotsizing_lazy.py",
+  "kind": "executed",
+  "expected": {
+   "standard": 57.0,
+   "cutting_planes": 57.0
+  }
+ },
+ "models/finished/markowitz_soco.py": {
+  "source": "examples/finished/markowitz_soco.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 0.0021894939281316248
+  }
+ },
+ "models/finished/mctransp.py": {
+  "source": "examples/finished/mctransp.py",
+  "kind": "executed",
+  "expected": {
+   "inst1": 43536.0,
+   "inst2": 1020.0,
+   "inst3": 17400.0
+  }
+ },
+ "models/finished/mkp.py": {
+  "source": "examples/finished/mkp.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 42.0
+  }
+ },
+ "models/finished/pfs.py": {
+  "source": "examples/finished/pfs.py",
+  "kind": "executed",
+  "note": "8 jobs and 5 machines instead of 15 and 10: SCIP did not finish the upstream size in reasonable time.",
+  "expected": {
+   "example": 11.0,
+   "objective": 69.0
+  }
+ },
+ "models/finished/piecewise.py": {
+  "source": "examples/finished/piecewise.py",
+  "kind": "executed",
+  "expected": {
+   "mult_selection": {
+    "objective": 639.5348837209301,
+    "X": 33.72093023255814,
+    "Y": 37.2093023255814,
+    "u": 2.7906976744186025
+   },
+   "convex_comb_sos": {
+    "objective": 639.5348837209301,
+    "X": 33.72093023255814,
+    "Y": 37.2093023255814,
+    "u": 2.7906976744186025
+   },
+   "convex_comb_dis": {
+    "objective": 639.5348837209301,
+    "X": 33.72093023255814,
+    "Y": 37.2093023255814,
+    "u": 2.7906976744186025
+   },
+   "convex_comb_dis_log": {
+    "objective": 639.5348837209299,
+    "X": 33.720930232558146,
+    "Y": 37.20930232558139,
+    "u": 2.790697674418581
+   },
+   "convex_comb_agg": {
+    "objective": 639.5348837209303,
+    "X": 33.72093023255813,
+    "Y": 37.209302325581405,
+    "u": 2.7906976744186203
+   },
+   "convex_comb_agg_log": {
+    "objective": 639.5348837209299,
+    "X": 33.720930232558146,
+    "Y": 37.20930232558139,
+    "u": 2.790697674418581
+   }
+  }
+ },
+ "models/finished/prodmix_soco.py": {
+  "source": "examples/finished/prodmix_soco.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 7.478945285945616
+  }
+ },
+ "models/finished/rcs.py": {
+  "source": "examples/finished/rcs.py",
+  "kind": "executed",
+  "note": "Upstream reuses a loop variable, so the resource limits hold only up to period T-p+1 of the last job (`upstream`). `all_periods` is the same code with the range corrected.",
+  "expected": {
+   "make_1r": {
+    "upstream": 16.0,
+    "all_periods": 16.0
+   },
+   "make_2r": {
+    "upstream": 22.0,
+    "all_periods": 23.0
+   }
+  }
+ },
+ "models/finished/ssa.py": {
+  "source": "examples/finished/ssa.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 1968402.336013927
+  }
+ },
+ "models/finished/ssp.py": {
+  "source": "examples/finished/ssp.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 9.0
+  }
+ },
+ "models/finished/sudoku.py": {
+  "source": "examples/finished/sudoku.py",
+  "kind": "executed",
+  "expected": {
+   "grid": [
+    [
+     5,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     1,
+     2
+    ],
+    [
+     6,
+     7,
+     2,
+     1,
+     9,
+     5,
+     3,
+     4,
+     8
+    ],
+    [
+     1,
+     9,
+     8,
+     3,
+     4,
+     2,
+     5,
+     6,
+     7
+    ],
+    [
+     8,
+     5,
+     9,
+     7,
+     6,
+     1,
+     4,
+     2,
+     3
+    ],
+    [
+     4,
+     2,
+     6,
+     8,
+     5,
+     3,
+     7,
+     9,
+     1
+    ],
+    [
+     7,
+     1,
+     3,
+     9,
+     2,
+     4,
+     8,
+     5,
+     6
+    ],
+    [
+     9,
+     6,
+     1,
+     5,
+     3,
+     7,
+     2,
+     8,
+     4
+    ],
+    [
+     2,
+     8,
+     7,
+     4,
+     1,
+     9,
+     6,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     5,
+     2,
+     8,
+     6,
+     1,
+     7,
+     9
+    ]
+   ]
+  }
+ },
+ "models/finished/transp.py": {
+  "source": "examples/finished/transp.py",
+  "kind": "executed",
+  "expected": {
+   "inst1": 3370.0,
+   "inst2": 1020.0
+  }
+ },
+ "models/finished/transp_nofn.py": {
+  "source": "examples/finished/transp_nofn.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 3370.0
+  }
+ },
+ "models/finished/tsp.py": {
+  "source": "examples/finished/tsp.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 10.542345075727965
+  }
+ },
+ "models/finished/weber_soco.py": {
+  "source": "examples/finished/weber_soco.py",
+  "kind": "executed",
+  "expected": {
+   "single": 843.9871422620416,
+   "multiple": 843.9871419721114
+  }
+ },
+ "models/tutorial/even.py": {
+  "source": "examples/tutorial/even.py",
+  "kind": "executed",
+  "expected": {
+   "parity": [
+    0,
+    1,
+    -1,
+    -1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    0
+   ]
+  }
+ },
+ "models/tutorial/logical.py": {
+  "source": "examples/tutorial/logical.py",
+  "kind": "executed",
+  "note": "only the resultants are unique",
+  "expected": {
+   "and": 0,
+   "or": 1,
+   "xor_parity": 1,
+   "xor_resultant": 1
+  }
+ },
+ "models/tutorial/puzzle.py": {
+  "source": "examples/tutorial/puzzle.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 4.0,
+   "octopuses": 2.0,
+   "turtles": 2.0,
+   "cranes": 28.0
+  }
+ },
+ "models/unfinished/cutstock.py": {
+  "source": "examples/unfinished/cutstock.py",
+  "kind": "executed",
+  "expected": {
+   "example1": {
+    "lp_objective": 46.25,
+    "rolls": 47
+   },
+   "example2": {
+    "lp_objective": 12.5,
+    "rolls": 13
+   }
+  }
+ },
+ "models/unfinished/diet_std.py": {
+  "source": "examples/unfinished/diet_std.py",
+  "kind": "executed",
+  "note": "The instance is infeasible.",
+  "expected": {
+   "status": "infeasible"
+  }
+ },
+ "models/unfinished/eld.py": {
+  "source": "examples/unfinished/eld.py",
+  "kind": "executed",
+  "expected": {
+   "lower_bound": {
+    "1800": 17963.828032880483,
+    "2520": 24169.91327840579
+   }
+  }
+ },
+ "models/unfinished/eoq_soco.py": {
+  "source": "examples/unfinished/eoq_soco.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 1263.647807296782
+  }
+ },
+ "models/unfinished/flp_nonlinear.py": {
+  "source": "examples/unfinished/flp_nonlinear.py",
+  "kind": "executed",
+  "expected": {
+   "mselect": 6519.96468634245,
+   "cc_dis_strong": 6519.9646863424505,
+   "cc_dis": 6519.9646863424505,
+   "cc_dis_log": 6519.96468634245,
+   "cc_agg": 6519.9646863424505,
+   "cc_agg_log": 6519.9646863424505,
+   "sos": 6519.96468634245
+  }
+ },
+ "models/unfinished/flp_nonlinear_soco.py": {
+  "source": "examples/unfinished/flp_nonlinear_soco.py",
+  "kind": "executed",
+  "expected": {
+   "sos": 7425.034076076071,
+   "soco": 7702.652278424257
+  }
+ },
+ "models/unfinished/gpp.py": {
+  "source": "examples/unfinished/gpp.py",
+  "kind": "executed",
+  "expected": {
+   "gpp": 2.0,
+   "gpp_qo": 2.0,
+   "gpp_qo_ps": 2.0,
+   "gpp_soco": 2.0
+  }
+ },
+ "models/unfinished/kcenter.py": {
+  "source": "examples/unfinished/kcenter.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 0.21870342808099733
+  }
+ },
+ "models/unfinished/kcenter_binary_search.py": {
+  "source": "examples/unfinished/kcenter_binary_search.py",
+  "kind": "executed",
+  "expected": {
+   "upper_bound": 0.13870298768273204
+  }
+ },
+ "models/unfinished/lotsizing.py": {
+  "source": "examples/unfinished/lotsizing.py",
+  "kind": "executed",
+  "expected": {
+   "standard": 31001.0,
+   "facility_location": 31000.999999999993
+  }
+ },
+ "models/unfinished/lotsizing_cut.py": {
+  "source": "examples/unfinished/lotsizing_cut.py",
+  "kind": "executed",
+  "expected": {
+   "standard": 57.0,
+   "cutting_planes": 57.0
+  }
+ },
+ "models/unfinished/lotsizing_echelon.py": {
+  "source": "examples/unfinished/lotsizing_echelon.py",
+  "kind": "executed",
+  "note": "calc_rho misses items more than two levels below the final product, so mils_echelon (207.5) disagrees with mils_standard (328.75) on make_data_10. mils_echelon_full_rho is the upstream model with rho = (I - phi)^-1 - I.",
+  "expected": {
+   "make_data": {
+    "mils_standard": 220.0,
+    "mils_echelon": 220.0,
+    "mils_echelon_full_rho": 220.0
+   },
+   "make_data_10": {
+    "mils_standard": 328.75,
+    "mils_echelon": 207.5,
+    "mils_echelon_full_rho": 328.75
+   }
+  }
+ },
+ "models/unfinished/mctransp_tuplelist.py": {
+  "source": "examples/unfinished/mctransp_tuplelist.py",
+  "kind": "executed",
+  "expected": {
+   "inst1": 43536.0,
+   "inst2": 1020.0
+  }
+ },
+ "models/unfinished/portfolio_soco.py": {
+  "source": "examples/unfinished/portfolio_soco.py",
+  "kind": "executed",
+  "expected": {
+   "objective": {
+    "0.1": 1.139326039783877,
+    "0.05": 1.112571118213185,
+    "0.02": 1.0839390434718392,
+    "0.01": "infeasible"
+   }
+  }
+ },
+ "models/unfinished/scheduling.py": {
+  "source": "examples/unfinished/scheduling.py",
+  "kind": "executed",
+  "note": "Models as written upstream. The time-indexed model lets jobs start one period before their release date (77, true optimum 89), and the first cutting plane covers only the last job, so the LP values are not lower bounds.",
+  "expected": {
+   "linear_ordering": 71.0,
+   "time_index": 77.0,
+   "disjunctive": 89.0,
+   "cutting_plane_heuristic": 93,
+   "cutting_plane_bounds": [
+    118.0,
+    124.0
+   ]
+  }
+ },
+ "models/unfinished/staff_sched.py": {
+  "source": "examples/unfinished/staff_sched.py",
+  "kind": "executed",
+  "note": "Both instances are infeasible: 42 and 49 shifts are required, 40 are available.",
+  "expected": {
+   "status": {
+    "make_data_trick": "infeasible",
+    "make_data": "infeasible"
+   }
+  }
+ },
+ "models/unfinished/staff_sched_mo.py": {
+  "source": "examples/unfinished/staff_sched_mo.py",
+  "kind": "executed",
+  "expected": {
+   "minimum_cost": 460000.0,
+   "minimum_uncovered": 2.0000000000000004,
+   "cost_by_limit": {
+    "41": 460000.0,
+    "40": 460000.0,
+    "39": 460000.0,
+    "38": 460000.0,
+    "37": 460000.0,
+    "36": 460000.0,
+    "35": 460000.0,
+    "34": 460000.0,
+    "33": 460000.0,
+    "32": 460000.0,
+    "31": 460000.0,
+    "30": 460000.0,
+    "29": 460000.0,
+    "28": 460000.0,
+    "27": 460000.0,
+    "26": 460000.0,
+    "25": 460000.0,
+    "24": 460000.0,
+    "23": 460000.0,
+    "22": 460000.0,
+    "21": 464000.0,
+    "20": 468000.0,
+    "19": 472500.0,
+    "18": 477000.0,
+    "17": 482000.0,
+    "16": 487000.0,
+    "15": 492500.0,
+    "14": 498000.0,
+    "13": 506000.0,
+    "12": 514000.0,
+    "11": 522000.00000000006,
+    "10": 531000.0,
+    "9": 540000.0,
+    "8": 549000.0,
+    "7": 559000.0,
+    "6": 569000.0,
+    "5": 579000.0,
+    "4": 589000.0,
+    "3": 607000.0
+   }
+  }
+ },
+ "models/unfinished/tsp_flow.py": {
+  "source": "examples/unfinished/tsp_flow.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 5.754743201661962
+  }
+ },
+ "models/unfinished/tsp_lazy.py": {
+  "source": "examples/unfinished/tsp_lazy.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 10.542345075727965
+  }
+ },
+ "models/unfinished/tsp_mo.py": {
+  "source": "examples/unfinished/tsp_mo.py",
+  "kind": "executed",
+  "note": "Costs are symmetric and times are not, so a tour and its reverse have equal cost. With weight 0 on the time only the cost of the ideal point model is therefore compared.",
+  "expected": {
+   "minimum_time": 12.930682296265518,
+   "minimum_cost": 3.5503176951815636,
+   "segmentation_costs": [
+    3.550317695181563,
+    3.866001662036189,
+    4.957452135602192,
+    6.263634419701146,
+    7.7967391668595045,
+    9.864752052210232,
+    13.178031531017535
+   ],
+   "ideal_point_weight_0_cost": 3.5503176951815636,
+   "ideal_point": [
+    [
+     17.917092472878767,
+     4.307142915441828
+    ],
+    [
+     16.88650864083399,
+     5.399425150590202
+    ],
+    [
+     16.11158623571531,
+     6.298712175920246
+    ],
+    [
+     15.532900689545997,
+     7.130932288973964
+    ],
+    [
+     14.511164717255948,
+     8.76150513905365
+    ],
+    [
+     12.930682296265518,
+     13.178031531017538
+    ]
+   ],
+   "scalarization_front": [
+    [
+     12.930682296,
+     13.178031531
+    ],
+    [
+     12.93202741,
+     13.014749527
+    ],
+    [
+     13.022322999,
+     12.543113872
+    ],
+    [
+     13.296408738,
+     11.567860329
+    ],
+    [
+     13.394268219,
+     11.245742931
+    ],
+    [
+     13.441678941,
+     11.100463209
+    ],
+    [
+     13.753125902,
+     10.323251093
+    ],
+    [
+     14.172963704,
+     9.403489036
+    ],
+    [
+     14.511164717,
+     8.761505139
+    ],
+    [
+     15.029907145,
+     7.928901429
+    ],
+    [
+     15.53290069,
+     7.130932289
+    ],
+    [
+     16.111586236,
+     6.298712176
+    ],
+    [
+     16.656074821,
+     5.665617778
+    ],
+    [
+     16.886508641,
+     5.399425151
+    ],
+    [
+     17.016154201,
+     5.260068915
+    ],
+    [
+     17.299214238,
+     4.957452136
+    ],
+    [
+     17.917092473,
+     4.307142915
+    ],
+    [
+     18.072695654,
+     4.148391146
+    ],
+    [
+     18.271721148,
+     3.979522516
+    ],
+    [
+     18.638879278,
+     3.697133032
+    ],
+    [
+     18.807364853,
+     3.641331737
+    ],
+    [
+     19.061327317,
+     3.568936007
+    ],
+    [
+     19.55045566,
+     3.550317695
+    ]
+   ]
+  }
+ },
+ "models/unfinished/tsptw.py": {
+  "source": "examples/unfinished/tsptw.py",
+  "kind": "executed",
+  "expected": {
+   "example": {
+    "mtztw": 48.0,
+    "mtz2tw": 48.0,
+    "tsptw2": 48.0
+   },
+   "random": {
+    "mtztw": 349.92505285056757,
+    "mtz2tw": 349.92505285056757,
+    "tsptw2": 349.92505285056757
+   }
+  }
+ },
+ "models/unfinished/vrp.py": {
+  "source": "examples/unfinished/vrp.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 3.477389914025889
+  }
+ },
+ "models/unfinished/vrp_lazy.py": {
+  "source": "examples/unfinished/vrp_lazy.py",
+  "kind": "executed",
+  "note": "15 nodes instead of 19: SCIP did not finish the upstream size within 5000 s.",
+  "expected": {
+   "objective": 4.73626838102458
+  }
+ }
+}
